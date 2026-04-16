@@ -1,0 +1,9 @@
+# PowerShell
+TestResults/
+*.clixml
+
+# General
+.vscode/
+*.log
+*.tmp
+*.bak
